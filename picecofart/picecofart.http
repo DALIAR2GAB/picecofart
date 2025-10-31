@@ -1,0 +1,6 @@
+@picecofart_HostAddress = http://localhost:5045
+
+GET {{picecofart_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
